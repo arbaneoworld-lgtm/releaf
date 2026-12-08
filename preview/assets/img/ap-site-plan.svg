@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" width="400" height="220" aria-hidden="true">
+<rect width="400" height="220" fill="#F7F8F3"/>
+<g stroke="#A9CFB0" stroke-width="1"><path d="M20 0v220"/><path d="M40 0v220"/><path d="M60 0v220"/><path d="M80 0v220"/><path d="M100 0v220"/><path d="M120 0v220"/><path d="M140 0v220"/><path d="M160 0v220"/><path d="M180 0v220"/><path d="M200 0v220"/><path d="M220 0v220"/><path d="M240 0v220"/><path d="M260 0v220"/><path d="M280 0v220"/><path d="M300 0v220"/><path d="M320 0v220"/><path d="M340 0v220"/><path d="M360 0v220"/><path d="M380 0v220"/><path d="M0 20h400"/><path d="M0 40h400"/><path d="M0 60h400"/><path d="M0 80h400"/><path d="M0 100h400"/><path d="M0 120h400"/><path d="M0 140h400"/><path d="M0 160h400"/><path d="M0 180h400"/><path d="M0 200h400"/></g>
+<rect x="40" y="40" width="120" height="80" fill="#fff" stroke="#182820" stroke-width="1.4"/><rect x="180" y="40" width="80" height="120" fill="#fff" stroke="#182820" stroke-width="1.4"/>
+<rect x="56" y="150" width="96" height="36" rx="18" fill="#E4EFE6" stroke="#176446" stroke-width="1.4" stroke-dasharray="5 4"/>
+<path d="M120 120v30" stroke="#176446" stroke-width="2.4" stroke-dasharray="4 3"/>
+<circle cx="320" cy="70" r="26" fill="#A9CFB0"/><circle cx="340" cy="150" r="20" fill="#8FBF99"/><circle cx="296" cy="176" r="14" fill="#A9CFB0"/>
+<path d="M0 204h400" stroke="#EEDFC8" stroke-width="16"/>
+</svg>
