@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-labelledby="t"><title id="t">Concept illustration of a landscaped development with a generic underground sanitation unit</title>
+<rect width="720" height="440" fill="#EFF4EC"/>
+<circle cx="590" cy="86" r="34" fill="#EEDFC8"/>
+<g fill="none" stroke="#A9CFB0" stroke-width="1.2" opacity=".7"><path d="M40 70h90M70 84h70"/><path d="M470 60h70M450 74h60"/></g>
+<!-- buildings -->
+<g stroke="#182820" stroke-width="1.4" stroke-linejoin="round">
+ <rect x="150" y="96" width="118" height="204" fill="#FFFFFF"/>
+ <rect x="268" y="140" width="96" height="160" fill="#F7F8F3"/>
+ <rect x="384" y="168" width="150" height="132" fill="#FFFFFF"/>
+ <path d="M376 168h166" />
+</g>
+<g fill="#A9CFB0">
+ <rect x="166" y="112" width="20" height="16" rx="2"/><rect x="199" y="112" width="20" height="16" rx="2"/><rect x="232" y="112" width="20" height="16" rx="2"/>
+ <rect x="166" y="142" width="20" height="16" rx="2"/><rect x="199" y="142" width="20" height="16" rx="2"/><rect x="232" y="142" width="20" height="16" rx="2"/>
+ <rect x="166" y="172" width="20" height="16" rx="2"/><rect x="199" y="172" width="20" height="16" rx="2"/><rect x="232" y="172" width="20" height="16" rx="2"/>
+ <rect x="166" y="202" width="20" height="16" rx="2"/><rect x="199" y="202" width="20" height="16" rx="2"/><rect x="232" y="202" width="20" height="16" rx="2"/>
+ <rect x="166" y="232" width="20" height="16" rx="2"/><rect x="199" y="232" width="20" height="16" rx="2"/><rect x="232" y="232" width="20" height="16" rx="2"/>
+</g>
+<g fill="#EEDFC8">
+ <rect x="282" y="156" width="68" height="10" rx="2"/><rect x="282" y="182" width="68" height="10" rx="2"/><rect x="282" y="208" width="68" height="10" rx="2"/><rect x="282" y="234" width="68" height="10" rx="2"/>
+</g>
+<g fill="#A9CFB0">
+ <rect x="400" y="186" width="34" height="26" rx="2"/><rect x="442" y="186" width="34" height="26" rx="2"/><rect x="484" y="186" width="34" height="26" rx="2"/>
+ <rect x="400" y="224" width="34" height="26" rx="2"/><rect x="484" y="224" width="34" height="26" rx="2"/>
+</g>
+<rect x="443" y="256" width="32" height="44" fill="#176446"/>
+<!-- trees -->
+<g>
+ <path d="M96 300v-46" stroke="#182820" stroke-width="1.4"/><circle cx="96" cy="238" r="26" fill="#A9CFB0"/><circle cx="110" cy="226" r="16" fill="#8FBF99"/>
+ <path d="M594 300v-56" stroke="#182820" stroke-width="1.4"/><circle cx="594" cy="228" r="32" fill="#A9CFB0"/><circle cx="574" cy="214" r="18" fill="#8FBF99"/>
+ <path d="M640 300v-30" stroke="#182820" stroke-width="1.4"/><circle cx="640" cy="260" r="16" fill="#8FBF99"/>
+ <circle cx="372" cy="292" r="10" fill="#8FBF99"/><circle cx="386" cy="294" r="8" fill="#A9CFB0"/>
+</g>
+<!-- ground -->
+<rect x="0" y="300" width="720" height="140" fill="#EEDFC8"/>
+<path d="M0 300h720" stroke="#182820" stroke-width="1.4"/>
+<g fill="#E3CFAF"><circle cx="60" cy="350" r="2"/><circle cx="140" cy="400" r="2"/><circle cx="250" cy="380" r="2"/><circle cx="660" cy="360" r="2"/><circle cx="620" cy="412" r="2"/><circle cx="110" cy="420" r="2"/></g>
+<!-- pipe + generic underground unit (conceptual, not a specification) -->
+<path d="M458 300v28h-28" fill="none" stroke="#176446" stroke-width="5" stroke-linecap="round"/>
+<rect x="214" y="320" width="216" height="76" rx="38" fill="#FFFFFF" stroke="#176446" stroke-width="1.6"/>
+<rect x="226" y="332" width="192" height="52" rx="26" fill="#E4EFE6"/>
+<path d="M242 366c18-8 34 8 52 0s34-8 52 0 34 8 52 0" fill="none" stroke="#A9CFB0" stroke-width="2"/>
+<rect x="304" y="300" width="36" height="22" fill="#FFFFFF" stroke="#176446" stroke-width="1.6"/>
+<path d="M296 300h52" stroke="#182820" stroke-width="2.4"/>
+<!-- foliage edges -->
+<g fill="#176446" opacity=".9"><path d="M0 440c10-40 30-70 66-88-8 34-28 66-66 88Z"/><path d="M0 440c26-24 56-36 92-36-22 20-54 34-92 36Z" fill="#8FBF99"/></g>
+<g fill="#176446" opacity=".9"><path d="M720 440c-12-44-34-74-72-92 6 38 30 70 72 92Z"/><path d="M720 440c-28-22-60-32-98-30 24 18 58 30 98 30Z" fill="#8FBF99"/></g>
+</svg>
